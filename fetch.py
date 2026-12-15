@@ -15,7 +15,6 @@ def fetch(what, where, page=1):
         "where": where,
         "results_per_page": 50,
     }
-    print([k for k, v in params.items() if v])
     response = requests.get(
         URL.format(page=page),
         params=params,
