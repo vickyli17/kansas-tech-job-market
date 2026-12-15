@@ -7,7 +7,8 @@ from fetch import fetch
 load_dotenv()
 engine = create_engine(os.getenv("DB_URL"))
 
-SEARCHES = ["software developer", "data analyst", "QA analyst"]
+SEARCHES = ["software developer", "data analyst", "QA engineer",
+            "software engineer", "junior developer", "data engineer"]
 AREAS = ["Wichita", "Overland Park", "Olathe"]
 PAGES = 2  # 50 jobs per page
 
