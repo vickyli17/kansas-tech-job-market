@@ -1,0 +1,1 @@
+[View the full dashboard (PDF)](Job_Market_Dashboard.pdf)
